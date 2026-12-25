@@ -1,0 +1,1 @@
+"""MarketIQ equity research."""
